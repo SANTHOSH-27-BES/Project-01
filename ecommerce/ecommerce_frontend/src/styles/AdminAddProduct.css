@@ -1,0 +1,85 @@
+
+.admin-add-container {
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+
+.admin-add-card {
+  width: 450px;
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+
+.admin-title {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #1e3a8a;
+  margin-bottom: 20px;
+}
+
+
+.admin-add-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-add-form label {
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+  font-weight: 600;
+  color: #333;
+}
+
+.admin-add-form input,
+.admin-add-form textarea {
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.admin-add-form input:focus,
+.admin-add-form textarea:focus {
+  border-color: #2563eb;
+}
+
+
+.admin-img-preview {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.admin-btn {
+  padding: 12px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.admin-btn:hover {
+  background: #1e40af;
+}
+
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

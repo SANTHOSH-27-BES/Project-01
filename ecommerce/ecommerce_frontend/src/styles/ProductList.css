@@ -1,0 +1,3 @@
+.pl-header { align-items:center; }
+.pl-search { width:280px; }
+@media(max-width:640px) { .pl-search { width:100%; margin-top:12px; } .pl-header { flex-direction:column; align-items:flex-start; gap:12px; } }

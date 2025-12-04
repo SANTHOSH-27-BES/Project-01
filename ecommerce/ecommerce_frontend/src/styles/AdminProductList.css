@@ -1,0 +1,114 @@
+
+.admin-list-container {
+  padding: 40px;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+
+.admin-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.admin-list-header h1 {
+  font-size: 2rem;
+  color: #1e3a8a;
+}
+
+
+.admin-add-btn {
+  padding: 10px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-add-btn:hover {
+  background: #1e40af;
+}
+
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 22px;
+}
+
+
+.admin-product-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  transition: 0.2s ease;
+}
+
+.admin-product-card:hover {
+  transform: translateY(-4px);
+}
+
+
+.admin-product-img {
+  height: 180px;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.admin-product-name {
+  margin-top: 12px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #222;
+}
+
+
+.admin-product-price {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.admin-card-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+
+.admin-edit-btn {
+  flex: 1;
+  margin-right: 8px;
+  padding: 10px;
+  background: #059669;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-edit-btn:hover {
+  background: #047857;
+}
+
+
+.admin-delete-btn {
+  flex: 1;
+  padding: 10px;
+  background: #dc2626;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.admin-delete-btn:hover {
+  background: #b91c1c;
+}

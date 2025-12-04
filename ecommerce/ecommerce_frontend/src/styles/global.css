@@ -1,0 +1,36 @@
+/* global.css - basic reset and theme tokens */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body, #root { height: 100%; font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: #f6f7fb; color: #0f1724; }
+a { color: inherit; text-decoration: none; }
+
+:root {
+  --primary: #2563eb;    /* vibrant blue */
+  --primary-dark: #1e40af;
+  --muted: #6b7280;
+  --card-bg: #ffffff;
+  --accent: #06b6d4;     /* teal-ish */
+  --danger: #ef4444;
+  --shadow: 0 10px 30px rgba(17,24,39,0.08);
+  --radius: 12px;
+}
+
+/* re-usable utility classes used across components */
+.container { max-width: 1100px; margin: 28px auto; padding: 0 16px; }
+.row { display: flex; gap: 16px; align-items: center; }
+.col { flex: 1; }
+.card { background: var(--card-bg); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px; }
+
+/* Buttons */
+.btn { display:inline-block; padding: 10px 14px; border-radius: 10px; border: none; font-weight: 600; cursor: pointer; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-primary:hover { background: var(--primary-dark); }
+.btn-ghost { background: transparent; border: 1px solid #e6e9ef; color: #0f1724; }
+.input { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #e6e9ef; }
+
+/* small text */
+.small { font-size: 0.9rem; color: var(--muted); }
+
+/* grid */
+.grid-3 { display:grid; grid-template-columns: 1fr; gap:18px; }
+@media(min-width:700px) { .grid-3 { grid-template-columns: repeat(2,1fr); } }
+@media(min-width:1000px) { .grid-3 { grid-template-columns: repeat(3,1fr); } }
